@@ -31,7 +31,7 @@
 * Add reviewers from github.
 
 ### Github:
-* From _Code _ tab -> Create pull request -> select branches -> Add Title (task name) + description -> Add Reviewers -> Create Pull Request
+* From _Code_ tab -> Create pull request -> select branches -> Add Title (task name) + description -> Add Reviewers -> Create Pull Request
 * The reviewers will be notified and they can do the code review. After pull request is accepted -> Merge pull request.
 
 
