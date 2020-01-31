@@ -15,13 +15,13 @@
 * When implementation is completed, create _pull request_(and add reviewers).
 * _Code review_ time
 * When task is accepted, _merge pull request._
-* Test task on **dev **branch.
+* Test task on **dev**branch.
 * We have to set a **code freeze** time.
 * After **code freeze**, the whole application will be tested on _dev _branch and, if the tests pass, **dev **will be merged on the **master **branch. 
 * If bugs are found on dev branch, and there is not time to fix them before the demo, we can _revert _the changes that introduced the bugs. 
 * If no bugs found, merge dev on master.
 * Demo time
-* **DEV **branch will be updated with the master at the beginning of each sprint.
+* **DEV**branch will be updated with the master at the beginning of each sprint.
 
 
 ## How to create a Pull Request?
