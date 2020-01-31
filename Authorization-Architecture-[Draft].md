@@ -7,3 +7,5 @@ This sevice will expose the following endpoints:
 * {our_url}/login
 * {our_url}/logout
 * {our_url}/management/users
+
+# Json Web Token
