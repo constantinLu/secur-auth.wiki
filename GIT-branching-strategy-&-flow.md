@@ -15,7 +15,8 @@
 * From Pull Request Window: Base Branch -> dev; Add Title (task name)  and Description -> OK
 
 ### Github:
-* From _Code _ tab -> Create pull request -> select branches -> 
+* From _Code _ tab -> Create pull request -> select branches -> Add Title (task name) + description -> Add Reviewers -> Create Pull Request
+* The reviewers will be notified and they can do the code review. After pull request is accepted -> Merge pull request.
 
 
 
