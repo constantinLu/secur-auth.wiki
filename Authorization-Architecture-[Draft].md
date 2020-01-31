@@ -9,3 +9,8 @@ This sevice will expose the following endpoints:
 * {our_url}/management/users
 
 # Json Web Token
+The token will contain the following:
+* username
+* password
+* issued at
+* expiry date
