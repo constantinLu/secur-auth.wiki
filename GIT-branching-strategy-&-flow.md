@@ -6,7 +6,7 @@
 
 2. A new branch **dev** it will be created. The purpose of this branch is for integration and testing. Here the feature branches will be merged (after code review), during the sprint. 
 
-3. For each task, a **feature_branch** will be created (from dev branch). The branch will have the name of the task. It is recommended to constantly _commit _changes on this branch (and _push_). 
+3. For each task, a **feature_branch** will be created (from dev branch). The branch will have the name of the task. It is recommended to constantly _commit_ changes on this branch (and _push_). 
 
 ## Flow
 
