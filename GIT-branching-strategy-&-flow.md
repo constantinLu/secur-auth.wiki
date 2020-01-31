@@ -10,6 +10,8 @@
 
 ## Flow
 
+
+
 After _code freeze_, the whole application will be tested on this branch and, if the tests pass, **dev **will be merged on the **master **branch. If bugs are find on this branch, and there is not time to fix them before the demo, we can revert the changes that introduced the bugs. This branch will be updated with the master at the beginning of each sprint.
 
 After finishing the implementation of the task, a _pull request_ will be created. 
