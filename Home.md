@@ -1,7 +1,4 @@
-# Welcome to sec)(ur
-
-
-
+# Welcome to sec)(ur wiki!
 
 ### Technologies used:
 * React
