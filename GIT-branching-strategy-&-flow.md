@@ -14,7 +14,7 @@
 * Implement and _commit&push_.
 * When implementation is completed, create _pull request_(and add reviewers).
 * _Code review_ time: comment/approve -> submit review.
-* When task is accepted, _merge pull request._
+* When task is accepted (by each member of the team), _merge pull request._
 * Test task on **dev** branch.
 * We have to set a _code freeze_ time.
 * After _code freeze_, the whole application will be tested on **dev** branch and, if the tests pass, **dev** will be merged on the **master** branch. 
