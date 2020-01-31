@@ -13,7 +13,7 @@
 * Create **feature_branch** from **dev** .
 * Implement and _commit&push_.
 * When implementation is completed, create _pull request_(and add reviewers).
-* _Code review_ time
+* _Code review_ time: comment/approve -> submit review.
 * When task is accepted, _merge pull request._
 * Test task on **dev** branch.
 * We have to set a _code freeze_ time.
