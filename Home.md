@@ -1,7 +1,9 @@
-**# Welcome to sec)(ur**
+# Welcome to sec)(ur
 
 
-**### Technologies used:**
+
+
+### Technologies used:
 * React
 * Java 11
 * Spring 5
