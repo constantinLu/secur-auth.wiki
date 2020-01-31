@@ -1,6 +1,6 @@
 ## Branching
 
--is the way to work on different versions of a repository at one time.
+Is the way to work on different versions of a repository at one time.
 
 1. By default each repository has one branch named **master** - this will be the _release branch_.
 
