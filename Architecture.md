@@ -10,6 +10,8 @@ This sevice will expose the following endpoints:
 * POST: http://secur-auth/login
 * GET: http://secur-auth/logout
 * GET: http://secur-auth/management/users
+* POST: http://secur-auth/management/register-user
+* GET: http://secur-auth/{userId}
 
 ### Json Web Token
 The token will contain the following:
