@@ -7,11 +7,11 @@ Link for architectural diagrams: https://drive.google.com/drive/folders/1nW68Qp9
 ### Auth endpoints
 
 This sevice will expose the following endpoints:
-* POST: http://secur-auth/login
-* GET: http://secur-auth/logout
-* GET: http://secur-auth/management/users
-* POST: http://secur-auth/management/register-user
-* GET: http://secur-auth/users/{userId}
+* POST: http://secur-auth/api/v1/login
+* GET: http://secur-auth/api/v1/logout
+* GET: http://secur-auth/api/v1/users
+* POST: http://secur-auth/api/v1/users
+* GET: http://secur-auth/api/v1/users/{userId}
 
 ### Json Web Token
 The token will contain the following:
