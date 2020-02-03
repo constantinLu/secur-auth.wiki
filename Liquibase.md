@@ -28,9 +28,9 @@ Not all of these alternatives are what we need.
 * With Liquibase you can introduce a layer of abstraction by using XML, YAML or JSON to define DB changes. So, it is better suited to be used in a software product that is installed in different environments with different underlying DB technologies. 
 * Flyway uses SQL to define DB change. If you want to have full control over your SQL, however, Flyway is the tool of choice since you can change the database with fully tailored SQL or even Java code.
                                                       
-  Feature                                Liquibase             Flyway   
+|  Feature                               | Liquibase            | Flyway |  
 
- Database Source Control/Versioning         yes                  yes    
+ Database Source Control/Versioning        yes                  yes    
  Source Code Control Integrations          yes                  yes   
  Baseline generation                       yes                  yes     
  Language used for scripts                 XML,JSON,YML,SQL     SQL      
