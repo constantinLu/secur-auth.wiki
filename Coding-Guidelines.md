@@ -1,7 +1,7 @@
 # CODING GUIDE LINES
 * keep it simple. Simpler is always better. Reduce complexity as much as possible.
 * add logging with lombok log4j2 where needed.
-* if getters and setters needed without lombok, put them to the end of the class without comments or java doc.
+* if getters and setters are needed without lombok, put them to the end of the class without comments or java doc.
 * be conssistent with the packaging for all of the microservices (controller, service, repository, util, etc).
 * use explanatory variables.
 * if you do something a certain way, do all similar things in the same way.
