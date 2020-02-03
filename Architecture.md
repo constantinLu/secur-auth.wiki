@@ -1,8 +1,8 @@
 Architecture of the microservices
 
-# Secur Authorization
-
 Link for architectural diagrams: https://drive.google.com/drive/folders/1nW68Qp9Z3f8zf2HA7keP1Kz5MFiKn652
+
+# Secur Authorization
 
 ### Auth endpoints
 
