@@ -17,7 +17,7 @@ Is the way to work on different versions of a repository at one time.
 * When task is accepted (by min 2 reviewers), _merge pull request._
 * Test task on **dev** branch.
 * We have to set a _code freeze_ time.
-* After _code freeze_, the whole application will be tested on **dev** branch and, if the tests pass, **dev** will be merged on the **master** branch. 
+* After _code freeze_, the whole application will be tested on **dev** branch and, and when we have something working we can merge/rebase **dev** with **master**.
 * _Demo_ time.
 * **DEV** branch will be updated with the master at the beginning of each sprint.
 
