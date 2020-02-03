@@ -1,6 +1,7 @@
-### Reasons: 
+# Reasons: 
 * db versioning and db migration (migrate db schema between environments)?
 
+# What I found?
 Liquibase alternatives first search: 
 [https://www.saashub.com/liquibase-alternatives](https://www.saashub.com/liquibase-alternatives)
 Not all of these alternatives are what we need.
@@ -9,7 +10,7 @@ Not all of these alternatives are what we need.
 * sth similiar to Liquibase.
 [https://flywaydb.org/](https://flywaydb.org/)
 
-## Flyway vs Liquibase
+# Flyway vs Liquibase
 
 ### Flyway
 * Support for automated DB refactoring and versioning( through some commands: migrate, clean, info etc)
