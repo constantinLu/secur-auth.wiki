@@ -5,9 +5,9 @@ Architecture of the microservices
 ### Auth endpoints
 
 This sevice will expose the following endpoints:
-* http://secur-auth/login
-* http://secur-auth/logout
-* http://secur-auth/management/users
+* POST: http://secur-auth/login
+* GET: http://secur-auth/logout
+* GET: http://secur-auth/management/users
 
 ### Json Web Token
 The token will contain the following:
