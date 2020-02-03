@@ -25,5 +25,5 @@ CLEAN CODE CHEATSHEET: https://www.planetgeek.ch/wp-content/uploads/2014/11/Clea
 
 
 
-> _"Any fool can write code that a computer can understand. Good programmers write code that humans can understand."
+_"Any fool can write code that a computer can understand. Good programmers write code that humans can understand."_
                                                                                                quote by Martin Fowler  
