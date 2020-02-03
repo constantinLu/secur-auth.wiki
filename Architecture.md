@@ -1,6 +1,6 @@
 Architecture of the microservices
 
-# secur-auth
+# Secur Authorization
 
 Link for architectural diagrams: https://drive.google.com/drive/folders/1nW68Qp9Z3f8zf2HA7keP1Kz5MFiKn652
 
@@ -22,6 +22,6 @@ The token will contain the following:
 * authorities
 * roles
 
-# secur-profile
+# Secur Profile
 
-# secur-skills-data
+# Secur Skills Data
