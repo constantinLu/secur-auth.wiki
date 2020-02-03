@@ -18,7 +18,6 @@ Is the way to work on different versions of a repository at one time.
 * Test task on **dev** branch.
 * We have to set a _code freeze_ time.
 * After _code freeze_, the whole application will be tested on **dev** branch and, if the tests pass, **dev** will be merged on the **master** branch. 
-* If bugs are found on dev branch, and there is not time to fix them before the demo, we can _revert_ the changes that introduced the bugs. 
 * _Demo_ time.
 * **DEV** branch will be updated with the master at the beginning of each sprint.
 
