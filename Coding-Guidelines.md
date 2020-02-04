@@ -16,7 +16,15 @@
 * use conssistant spacing bewteen methods
 * getters and setters should be grouped at the bottom of the class;
 * @Overided methods should all be grouped in one section of the class.
-* add java doc to the complex methods 
+* add java doc to the complex methods
+
+### Scripts:
+* keep all scripts under /resources/scripts
+* create scripts will be kept under /resources/scripts/base
+* all other scripts will be kept under /resources/scripts/version
+* for each version, a folder will be created under /resources/scripts/version/{version_number} where {version_number} is the equivalent of the number of the sprint
+* naming convention for the base scripts is: create_{name_of_the_table}
+* naming convention for the version scripts is: {type_of_script}_{name_of_the_table}_{task_id} where {type_of_script} can be for example alter_table and {task_id} is like SEC_XXX
 
 **ON DEVELOPMENT...**
 
