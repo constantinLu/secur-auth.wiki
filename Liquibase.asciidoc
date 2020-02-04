@@ -39,7 +39,11 @@ Not all of these alternatives are what we need.
  Dynamic Parameter Support                 yes                  yes      
  CLI                                       yes                  yes      
  Java API for integration                  yes                  yes      
- Maven, gradle build tools support         yes                  yes    
+ Maven, gradle build tools support         yes                  yes   
+
+
+
+We decided to use Liquibase.  
 
 
 
