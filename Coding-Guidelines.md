@@ -29,6 +29,9 @@
 Example of packages:
 * /resources/scripts/version/1.0 (Sprint 1) and so on ...
 
+Example of script name:
+* alter_skills_SEC-9.sql
+
 
 **ON DEVELOPMENT...**
 
