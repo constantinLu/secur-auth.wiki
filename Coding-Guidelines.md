@@ -20,7 +20,7 @@
 
 ### Scripts:
 * keep all scripts under /resources/scripts
-* create scripts will be kept under /resources/scripts/base
+* create and drop scripts will be kept under /resources/scripts/base
 * all other scripts will be kept under /resources/scripts/version
 * for each version, a folder will be created under /resources/scripts/version/{version_number} where {version_number} is the equivalent of the number of the sprint
 * naming convention for the base scripts is: create_{name_of_the_table}
