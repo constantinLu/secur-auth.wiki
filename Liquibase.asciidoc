@@ -18,7 +18,7 @@ Not all of these alternatives are what we need.
 * you can create migration scripts in **SQL** and **Java**.
 
 ### Liquibase
-* Instead of SQL scripts, supports migration scripts in **XML**, **YAML** and **JSON** format.
+* Supports migration scripts in **SQL**, **XML**, **YAML** and **JSON** format.
 * When executed, Liquibase automatically applies all scripts that have not yet been applied and stores the metadata for all applied scripts in a special database table - very similar to Flyway. Also very similar to Flyway, Liquibase can be called via command line, build tools or directly via its Java API.
 
 ### Conclusion:
