@@ -29,6 +29,7 @@ Not all of these alternatives are what we need.
 * Flyway uses SQL to define DB change. If you want to have full control over your SQL, however, Flyway is the tool of choice since you can change the database with fully tailored SQL or even Java code.
                                                       
  **Feature**                               **Liquibase**            **Flyway**   
+
  Database Source Control/Versioning        yes                  yes    
  Source Code Control Integrations          yes                  yes   
  Baseline generation                       yes                  yes     
