@@ -26,6 +26,10 @@
 * naming convention for the base scripts is: create_{name_of_the_table}
 * naming convention for the version scripts is: {type_of_script}_{name_of_the_table}_{task_id} where {type_of_script} can be for example alter_table and {task_id} is like SEC_XXX
 
+Example of packages:
+* /resources/scripts/version/1.0 (Sprint 1) and so on ...
+
+
 **ON DEVELOPMENT...**
 
 
