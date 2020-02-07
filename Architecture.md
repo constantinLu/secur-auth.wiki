@@ -13,6 +13,15 @@ This sevice will expose the following endpoints:
 * POST: http://secur-auth/api/v1/users
 * GET: http://secur-auth/api/v1/users/{userId}
 
+# Secur Profile
+* POST: http://secur-profile/api/v1/login
+* GET: http://secur-profile/api/v1/profile
+* GET: http://secur-profile/api/v1/users
+
+# Secur Skills Data
+* GET: http://secur-skills-data/api/v1/skills
+
+
 ### Json Web Token
 The token will contain the following:
 
@@ -22,6 +31,3 @@ The token will contain the following:
 * authorities
 * roles
 
-# Secur Profile
-
-# Secur Skills Data
