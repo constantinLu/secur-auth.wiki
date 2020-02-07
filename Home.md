@@ -3,9 +3,11 @@
 ### Technologies used:
 * React
 * Java 11
-* Spring 5
+* Spring 2.2.4
 * Git
-* Jwt
+* Java Web Token
 * Lombok
+* MySql 8.0
+
 
 
