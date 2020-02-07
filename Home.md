@@ -4,6 +4,9 @@
 * React
 * Java 11
 * Spring 2.2.4
+** Spring Boot
+** Spring Security
+** Spring Cloud
 * Git
 * Java Web Token
 * Lombok
