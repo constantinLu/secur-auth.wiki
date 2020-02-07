@@ -8,6 +8,7 @@
 * Java Web Token
 * Lombok
 * MySql 8.0
+* Redis
 
 
 
