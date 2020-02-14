@@ -22,6 +22,8 @@ https://dimitr.im/spring-boot-jwt
 ## Rest 
 https://restfulapi.net/resource-naming/
 
+Status codes: https://restfulapi.net/http-status-codes/
+
 ## Agile 
 https://www.tothenew.com/blog/how-to-estimate-story-points-in-agile/
 https://www.mountaingoatsoftware.com/blog/what-are-story-points
